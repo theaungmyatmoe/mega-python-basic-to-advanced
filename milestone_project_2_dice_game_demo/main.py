@@ -148,3 +148,5 @@ def roll_two_dice(roller_name):
 # --- This is the standard Python way to run the main function ---
 if __name__ == "__main__":
     play_dice_game()
+
+raise ValueError("sucker")
