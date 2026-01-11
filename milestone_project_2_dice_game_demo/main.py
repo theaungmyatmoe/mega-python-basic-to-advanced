@@ -31,12 +31,6 @@
 #     - The loop will end when one player hits 0 points.
 #     - Print a "Game Over" message and declare the final winner.
 #
-# --- COACH'S SOLUTION & COMMENTS ---
-
-# --- 1. Import ---
-# This is a new concept for Unit 2. We are importing a "module"
-# which is a library of code someone else wrote.
-# `random` gives us access to functions for generating random numbers.
 import random
 
 
